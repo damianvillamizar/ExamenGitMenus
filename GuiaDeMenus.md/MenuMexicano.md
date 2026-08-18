@@ -3,4 +3,9 @@
 Nuestra comida te hara saltar de la silla ya sea por lo picante o por lo delicioso
 # PLATO PRINCIPAL
 Tacos
+# BEBIDAS
+Coca Cola
+Limonada
+Soda
+Agua 
 
